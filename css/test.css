@@ -95,7 +95,7 @@ body {
     padding-top: 8px;
 }
 
-.productcard .shoedata i {
+.productcard .shoedata .icons {
     padding-top: 7px
 }
 
@@ -127,34 +127,11 @@ body {
 .productcard .shoedata .a4 {
     background-color: #D75531;
       color: white;
+      padding: 4px 3px 4px 3px;
 }
 
 .productcard .shoedata .p5 {
     padding-top: 15px;
-}
-.productcard .shoedata .colors .clr{
-    width: 25px;
-    height: 25px;
-    /* border: 2px solid black; */
-    border-radius: 24px;
-    margin-right: 35px;
-    margin-top: 15px;
-}
-.productcard .shoedata .colors .d1{
-    float:left;
-    /* background-color:#DD5135 ; */
-    border: 2px solid red;
-  
-    
-}
-.productcard .shoedata .colors .d2{
-    float:left;
-     background-color: #10D054;
-}
-
-.productcard .shoedata .colors .d3{
-    float:left;
-    background-color: #E5BC17;
 }
 .productcard .shoedata .price{
     display: inline-block;
@@ -172,13 +149,46 @@ body {
     right: -15px;
     margin-top: 5px;
 }
-
-
-
-.clr div {
-    width: 17px;
-    height: 17px;
-    background-color: red;
-    border-radius: 50%;
-    margin: 2px;
+.clr{
+    width: 30px;
+    height: 30px;
+    border-radius: 25px;
+    /* border: 2px solid black; */
+    float: left;
+    margin: 12px 10px 0 10px;
 }
+.border{
+    width: 30px;
+    height: 30px;
+    border-radius: 25px;
+    border: 2px solid red;
+    float: left;
+    margin: 12px 10px 0 10px;
+}
+
+.clr .d1{
+    width: 20px;
+    height: 20px;
+    border-radius: 25px;
+    background-color: red;
+    margin: 3px;
+}
+.clr .d2{
+    width: 20px;
+    height: 20px;
+    border-radius: 25px;
+    background-color: green;
+    margin: 3px;
+}
+
+.clr .d3{
+    width: 20px;
+    height: 20px;
+    border-radius: 25px;
+    background-color: rgb(122, 78, 204);
+    margin: 3px;
+}
+
+ 
+
+
