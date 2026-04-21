@@ -9,6 +9,9 @@ h3 {
     border: 2px solid black;
     margin: 0 auto;
     display: flex;
+    /* column-gap: 10px;
+    row-gap: 10px; */
+    gap: 10px 10px;
 }
 
 .mainbox .d1 {
@@ -49,4 +52,46 @@ h3 {
 
 .jcse {
     justify-content: space-between;
+}
+
+.aic {
+    align-items: center;
+}
+
+.aife {
+    align-items: flex-end;
+}
+
+.aifs {
+    align-items: flex-start;
+}
+
+.acc {
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+.acfe {
+    flex-wrap: wrap;
+    align-content: flex-end;
+}
+
+.acfs {
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+.acsa {
+    flex-wrap: wrap;
+    align-content: space-around;
+}
+
+.acsb {
+    flex-wrap: wrap;
+    align-content: space-between;
+}
+
+.acse{
+    flex-wrap: wrap;
+    align-content: space-evenly;
 }
