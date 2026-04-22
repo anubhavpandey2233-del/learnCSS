@@ -19,7 +19,7 @@ section {
 
 .main-title {
     font-size: 40px;
-    
+
 }
 
 .sub-title {
@@ -65,46 +65,205 @@ section {
 
 .workflow .image {
     width: 45%;
-   
+
 }
 
 .workflow .image img {
     width: 100%;
 
 }
+
 .workflow .data {
     width: 45%;
-   
+
 }
-.data .main-title{
+
+.data .main-title {
     margin-bottom: 25px;
 }
 
-.workflow .data h4{
+.workflow .data h4 {
     /* margin-bottom: px; */
     font-size: 20px;
     color: #12151B;
 }
-.workflow .data p{
+
+.workflow .data p {
     line-height: 26px;
     margin: 20px 0 20px 0;
 }
-.workflow .data a{
+
+.workflow .data a {
     display: inline-block;
     text-decoration: none;
     /* width: 180px; */
     padding: 20px;
-    background-color:#C40D6C ;
+    background-color: #C40D6C;
     font-weight: 700;
     color: white;
     font-size: 20px;
     text-align: center;
-    margin:20px 0 70px 0;
+    margin: 20px 0 70px 0;
     border-radius: 3px;
+}
+
+/* --------How does it work?------- */
+
+
+/* ------control and contact-------- */
+.ctrl_cnt {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.control {
+    width: 55%;
+    /* border: 2px solid black; */
+
+}
+
+.phimg {
+    width: 45%;
+    /* border: 2px solid black; */
+}
+
+.ctrl_cnt .control p {
+    margin: 23px 0 40px 0;
+    line-height: 25px;
+    font-size: 20px;
+}
+
+.ctrl_cnt .control .c_mapp {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.c_mapp .chat {
+    width: 48.5%;
+}
+
+.c_mapp .chat h5 {
+    font-size: 22px;
+}
+
+.c_mapp .chat p {
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.c_mapp .chat img {
+    width: 80px;
+}
+
+.phimg img {
+    width: 100%;
+    margin-bottom: 70px;
+}
+
+/* ------control and contact-------- */
+
+
+
+
+/* -------safe and secure-------- */
+.safe_secure {
+    display: flex;
+    justify-content: space-between;
+}
+
+.safe_secure .image {
+    width: 47%;
+    /* border: 2px solid black; */
+}
+
+.safe_secure .sf_se {
+    width: 50%;
+    /* border: 2px solid black; */
+}
+
+.safe_secure .image img {
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.safe_secure .sf_se p {
+    font-size: 20px;
+    margin-top: 30px;
+    line-height: 28px;
+}
+
+.pay_sup {
+    display: flex;
+    justify-content: space-between;
+}
+
+.pay_sup .pay img {
+    width: 80px;
+    margin: 30px 0 20px 0;
+}
+
+.pay_sup .pay h5 {
+    font-size: 22px;
+    /* margin-bottom: -10px; */
+}
+
+.pay_sup .pay p {
+    font-size: 20px;
+}
+
+/* -------safe and secure-------- */
+
+
+/* ------ you waiting for?------ */
+#wait {
+    background-color: #232A35;
+}
+
+.waiting {
+
+    color: white;
+    padding: 60px 0 30px 0;
+}
+
+.waiting p {
+    font-size: 28px;
+    margin: 30px 0 30px 0;
+}
+
+.waiting a {
+    display: inline-block;
+    text-decoration: none;
+    /* width: 180px; */
+    padding: 20px;
+    background-color: #C40D6C;
+    font-weight: 700;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    margin: 50px 0 40px 0;
+    border-radius: 3px;
+}
+
+/* ------ you waiting for?------ */
+
+
+/* ------Check out the results!----- */
+.chk-rslt p {
+    font-size: 24px;
+    margin: 30px 0 40px 0;
+    line-height: 33px;
+}
+
+.chk-rslt .images {
+    width: 20%;
+    border: 2px solid black;
+    flex-wrap: wrap;
+
+
 }
 
 
 
-
-
-/* --------How does it work?------- */
+/* ------Check out the results!----- */
