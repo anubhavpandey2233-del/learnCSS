@@ -257,13 +257,143 @@ section {
 }
 
 .chk-rslt .images {
-    width: 20%;
-    border: 2px solid black;
+    display: flex;
     flex-wrap: wrap;
+    /* border: 2px solid black; */
+    justify-content: space-between;
+    row-gap: 30px;
+}
+.images .logo{
+    width: 28%;
+   flex-wrap: wrap;
+   
+  
+}
+.images .logo .design{
+    font-size: 25px;
+    margin: 15px 0 10px 0;
+   
+}
+.images .logo .price{
+     font-size: 25px;
+     margin-bottom: 15px;
+}
+.chk-rslt a {
+    display: inline-block;
+    text-decoration: none;
+    /* width: 180px; */
+    padding: 10px 20px 10px 20px;
+    background-color: #C40D6C;
+    font-weight: 500;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    margin: 50px 0 90px 45%;
+    border-radius: 3px;
+}
+/* ------Check out the results!----- */
 
 
+/* ---------Additional Help-------- */
+
+#additionalhelp{
+    background-color:  #232A35;
+    color: white;
+    padding: 50px 0 50px 0;
+}
+.addhelp p{
+    font-size: 25px;
+    margin: 20px 0 20px 0;
+}
+.addhelp .parent{
+    display: flex;
+    column-gap: 50px;
+    
+
+}
+.addhelp .parent .a1 a{
+    display: block;
+    color: white;
+    font-size: 25px;
+     margin: 20px 0 20px 0;
+   
+}
+
+.addhelp .parent .a2 a{
+    display: block;
+    color: white;
+    font-size: 25px;
+     margin: 20px 0 0px 0;
+}
+/* ---------Additional Help-------- */
+
+
+/* ----------Footer----------- */
+#footer{
+    background-color: #12151B;
+    padding-top: 40px;
+    color: white;
+}
+.footparent{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 60px;
+}
+.footparent .free img{
+width: 120px;
+}
+
+.footparent ul{
+    list-style-type: none;
+}
+.footparent ul li a {
+    display: block;
+   color: white;
+   
+   text-decoration: none;
+ 
+}
+.footparent .free a{
+    margin:10px 0 10px 0;
+}
+
+.fLogo a {
+    margin: 20px 0 20px 0 !important;
+}
+
+.footparent ul li a i{
+    margin-right: 10px;
+}
+.footparent .freelancer{
+    margin-left: 50px;
+
+}
+.footparent h3{
+    margin-bottom: 20px;
+}
+.footparent .footimg img{
+    display: block;
+    margin: 0 0 30px 0;
+}
+.footparent .footimg a i{
+    color: white;
+    margin-right: 10px;
+    font-size: 20px;
+}
+.footbottom{
+    display: flex;
+    
+    padding: 50px 0 60px 0;
+}
+.footbottom .parent{
+    display: flex;
+    justify-content: space-between;
+}
+
+.div3 {
+    width: 50%;
 }
 
 
 
-/* ------Check out the results!----- */
+ 
