@@ -1,0 +1,19 @@
+.combi >p{
+    font-family: cursive;
+    color: red;
+}
+.combi h2+p{
+    color: green;
+    font-weight: 600;
+}
+.combi div~p{
+    color: blue;
+    text-decoration: underline;
+}
+.combi div~h1{
+    color: blueviolet;
+}
+.combi h2+h5{
+    color: brown;
+}
+

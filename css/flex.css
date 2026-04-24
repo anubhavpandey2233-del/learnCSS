@@ -95,3 +95,18 @@ h3 {
     flex-wrap: wrap;
     align-content: space-evenly;
 }
+.asc{
+    align-self: center;
+}
+.asfe{
+    align-self: flex-end;
+}
+.asfg{
+    flex-grow: 2;
+}
+.fg{
+    flex-grow: 3;
+}
+.fs{
+    flex-shrink:2;
+}
