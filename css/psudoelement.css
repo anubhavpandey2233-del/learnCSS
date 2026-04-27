@@ -1,0 +1,13 @@
+.logo h1::first-letter{
+    color: red;
+    font-size: 40px;
+}
+.logo p::first-line{
+    color: red;
+}
+.logo h2::before{
+    content: '**';
+}
+.logo h2::after{
+    content: '--';
+}
